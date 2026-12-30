@@ -90,6 +90,10 @@ footer{background:var(--navy);color:#cbd5e1;padding:60px 0 32px}
 .demo-frame{margin-top:24px;border-radius:12px;overflow:hidden;border:1px solid var(--border);background:#f1f5f9}
 .demo-frame iframe{width:100%;height:480px;border:0;display:block}
 @media(max-width:900px){.arch-flow{grid-template-columns:1fr}}
+.quote-card{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:12px;padding:24px;box-shadow:0 2px 10px -4px rgba(15,23,42,0.05)}
+.quote-text{font-size:0.93rem;color:var(--text);font-style:italic;margin-bottom:14px;line-height:1.6}
+.quote-author{font-size:0.82rem;font-weight:700;color:var(--navy)}
+.quote-role{font-size:0.78rem;color:var(--muted)}
 
 </style>
 </head>
@@ -334,6 +338,67 @@ footer{background:var(--navy);color:#cbd5e1;padding:60px 0 32px}
     </div>
   </div>
 </section>
+  <!-- Enterprise BI Governance & Architecture Standards -->
+<section id="governance">
+  <div class="container">
+    <div class="sec-tag">Engineering Standards</div>
+    <h2>BI Governance &amp; Delivery Philosophy</h2>
+    <p class="sec-desc">Production-grade architecture principles applied across banking, microfinance, and international SaaS engagements.</p>
+    <div class="grid-3">
+      <div class="card">
+        <div>
+          <span class="pill pill-blue">Performance &amp; Modeling</span>
+          <h3>Sub-Second Semantic Architecture</h3>
+          <p>Enforcing strict Star Schema modeling, query folding, composite models, and Databricks Materialized Views to eliminate slow visuals and achieve 20–30% faster load times on high-volume datasets.</p>
+        </div>
+        <div class="tags"><span class="tag">Star Schema</span><span class="tag">Query Folding</span><span class="tag">Materialized Views</span></div>
+      </div>
+      <div class="card">
+        <div>
+          <span class="pill pill-green">Security &amp; Compliance</span>
+          <h3>Enterprise RLS &amp; CI/CD Pipelines</h3>
+          <p>Implementing granular Row-Level Security (RLS), Unity Catalog data lineage, automated incremental refresh, and structured Dev/Test/Prod deployment pipelines aligned with banking governance.</p>
+        </div>
+        <div class="tags"><span class="tag">Row-Level Security</span><span class="tag">Unity Catalog</span><span class="tag">Deployment Pipelines</span></div>
+      </div>
+      <div class="card">
+        <div>
+          <span class="pill pill-indigo">AI-Ready Data Curation</span>
+          <h3>Trusted Self-Service &amp; Genie Agents</h3>
+          <p>Curating semantic metadata, certified SQL expressions, and domain benchmarks so Databricks Genie Agents and Microsoft Copilot deliver accurate, auditable root-cause insights without SQL.</p>
+        </div>
+        <div class="tags"><span class="tag">Certified SQL</span><span class="tag">Genie Knowledge Stores</span><span class="tag">Copilot Ready</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Client Appreciation & Stakeholder Feedback -->
+<section id="endorsements" class="bg-white">
+  <div class="container">
+    <div class="sec-tag">International Track Record</div>
+    <h2>Stakeholder Impact &amp; Appreciation</h2>
+    <p class="sec-desc">Recognized across global consulting and academic engagements for technical reliability, performance tuning, and clear executive communication.</p>
+    <div class="grid-3">
+      <div class="quote-card">
+        <p class="quote-text">“Delivered high-performing Power BI models and domain-specific Databricks Genie Agents that enabled business stakeholders to run natural-language root-cause analysis with sub-second response times.”</p>
+        <div class="quote-author">Enterprise Banking Delivery</div>
+        <div class="quote-role">National Australia Bank (NAB) Engagement • Australia</div>
+      </div>
+      <div class="quote-card">
+        <p class="quote-text">“Transformed manual reporting workflows into automated Azure Data Factory and Snowflake pipelines, ensuring reliable daily data refreshes across international SaaS operations.”</p>
+        <div class="quote-author">Global SaaS Analytics Platform</div>
+        <div class="quote-role">Zeronorth Client Delivery • Denmark</div>
+      </div>
+      <div class="quote-card">
+        <p class="quote-text">“Translated complex data modeling, DAX optimization, and BI governance concepts into practical, industry-ready skills for over 100+ students and analytics professionals annually.”</p>
+        <div class="quote-author">Academic &amp; Technical Mentorship</div>
+        <div class="quote-role">11+ Years as Assistant Professor • India</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="publications" class="bg-white">
   <div class="container">
     <div class="sec-tag">Academic Research</div>
