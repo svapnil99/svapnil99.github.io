@@ -1,144 +1,155 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Svapnil Vakharia | Senior Power BI & Databricks AI/BI Specialist</title>
-    <meta name="description" content="Portfolio of Svapnil Vakharia - Senior Power BI Developer, Data Engineer, and Databricks AI/BI Specialist.">
-    <style>
-        :root {
-            --bg: #f8fafc;
-            --surface: #ffffff;
-            --navy: #0f172a;
-            --navy-light: #1e293b;
-            --primary: #2563eb;
-            --primary-hover: #1d4ed8;
-            --text-main: #1e293b;
-            --text-muted: #475569;
-            --border: #e2e8f0;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        html { scroll-behavior: smooth; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--text-main); background: var(--bg); line-height: 1.6; }
-        a { text-decoration: none; color: inherit; }
-        .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Svapnil Vakharia | Senior Power BI & Databricks AI/BI Specialist</title>
+<meta name="description" content="Portfolio of Svapnil Vakharia - Senior Power BI Developer, Data Engineer, and Databricks AI/BI Specialist.">
+<style>
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --navy: #0f172a;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --text-main: #1e293b;
+  --text-muted: #475569;
+  --border: #e2e8f0;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--text-main); background: var(--bg); line-height: 1.6; }
+a { text-decoration: none; color: inherit; }
+.container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 
-        /* Navbar */
-        nav { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.95); border-bottom: 1px solid var(--border); backdrop-filter: blur(8px); }
-        .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 68px; }
-        .logo { font-size: 1.25rem; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
-        .logo span { color: var(--primary); }
-        .nav-links { display: flex; gap: 28px; font-size: 0.9rem; font-weight: 500; color: var(--text-muted); }
-        .nav-links a:hover { color: var(--primary); }
-        .btn-nav { background: var(--primary); color: #fff; padding: 9px 18px; border-radius: 8px; font-size: 0.875rem; font-weight: 600; transition: 0.2s; }
-        .btn-nav:hover { background: var(--primary-hover); }
+/* Navbar */
+nav { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.95); border-bottom: 1px solid var(--border); backdrop-filter: blur(8px); }
+.nav-inner { display: flex; justify-content: space-between; align-items: center; height: 68px; }
+.logo { font-size: 1.25rem; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+.logo span { color: var(--primary); }
+.nav-links { display: flex; gap: 28px; font-size: 0.9rem; font-weight: 500; color: var(--text-muted); }
+.nav-links a:hover { color: var(--primary); }
+.btn-nav { background: var(--primary); color: #fff; padding: 9px 18px; border-radius: 8px; font-size: 0.875rem; font-weight: 600; transition: 0.2s; }
+.btn-nav:hover { background: var(--primary-hover); }
 
-        /* Hero */
-        header { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; padding: 80px 0 64px; }
-        .badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(59,130,246,0.15); border: 1px solid rgba(96,165,250,0.3); color: #93c5fd; padding: 6px 14px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; margin-bottom: 24px; }
-        .dot { width: 8px; height: 8px; background: #34d399; border-radius: 50%; }
-        h1 { font-size: clamp(2rem, 4.5vw, 3.25rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; max-width: 820px; margin-bottom: 20px; }
-        h1 span { color: #60a5fa; }
-        .hero-sub { font-size: 1.125rem; color: #cbd5e1; max-width: 720px; margin-bottom: 32px; }
-        .hero-sub strong { color: #fff; }
-        .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
-        .btn-primary { background: var(--primary); color: #fff; padding: 13px 24px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; transition: 0.2s; }
-        .btn-primary:hover { background: var(--primary-hover); }
-        .btn-secondary { background: rgba(255,255,255,0.08); color: #fff; border: 1px solid rgba(255,255,255,0.2); padding: 13px 24px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; transition: 0.2s; }
-        .btn-secondary:hover { background: rgba(255,255,255,0.15); }
+/* Hero */
+header { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; padding: 76px 0 60px; }
+.badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(59,130,246,0.15); border: 1px solid rgba(96,165,250,0.3); color: #93c5fd; padding: 6px 14px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; margin-bottom: 24px; }
+.dot { width: 8px; height: 8px; background: #34d399; border-radius: 50%; }
+h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; max-width: 820px; margin-bottom: 20px; }
+h1 span { color: #60a5fa; }
+.hero-sub { font-size: 1.1rem; color: #cbd5e1; max-width: 720px; margin-bottom: 32px; }
+.hero-sub strong { color: #fff; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.btn-primary { background: var(--primary); color: #fff; padding: 13px 24px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; transition: 0.2s; }
+.btn-primary:hover { background: var(--primary-hover); }
+.btn-secondary { background: rgba(255,255,255,0.08); color: #fff; border: 1px solid rgba(255,255,255,0.2); padding: 13px 24px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; transition: 0.2s; }
+.btn-secondary:hover { background: rgba(255,255,255,0.15); }
 
-        /* Metrics */
-        .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; margin-top: 56px; padding-top: 36px; border-top: 1px solid rgba(255,255,255,0.12); }
-        .metric-val { font-size: 1.85rem; font-weight: 800; color: #fff; }
-        .metric-lbl { font-size: 0.875rem; color: #94a3b8; margin-top: 4px; }
+/* Metrics */
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 24px; margin-top: 52px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,0.12); }
+.metric-val { font-size: 1.85rem; font-weight: 800; color: #fff; }
+.metric-lbl { font-size: 0.875rem; color: #94a3b8; margin-top: 4px; }
 
-        /* Sections */
-        section { padding: 72px 0; }
-        .bg-white { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-        .sec-tag { color: var(--primary); font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
-        h2 { font-size: 1.95rem; font-weight: 800; color: var(--navy); margin: 6px 0 8px; letter-spacing: -0.01em; }
-        .sec-desc { color: var(--text-muted); margin-bottom: 40px; max-width: 680px; }
+/* Sections */
+section { padding: 72px 0; scroll-margin-top: 68px; }
+.bg-white { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.sec-tag { color: var(--primary); font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+h2 { font-size: 1.95rem; font-weight: 800; color: var(--navy); margin: 6px 0 8px; letter-spacing: -0.01em; }
+.sec-desc { color: var(--text-muted); margin-bottom: 36px; max-width: 680px; }
 
-        /* Cards Grid */
-        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; }
-        .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.2s, box-shadow 0.2s; }
-        .card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px -8px rgba(15,23,42,0.1); }
-        .pill { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 4px 10px; border-radius: 999px; margin-bottom: 16px; }
-        .pill-blue { background: #eff6ff; color: #1d4ed8; }
-        .pill-green { background: #ecfdf5; color: #047857; }
-        .pill-indigo { background: #eef2ff; color: #4338ca; }
-        .card h3 { font-size: 1.18rem; font-weight: 700; color: var(--navy); margin-bottom: 12px; line-height: 1.35; }
-        .card p { font-size: 0.92rem; color: var(--text-muted); margin-bottom: 20px; }
-        .tags { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 16px; border-top: 1px solid #f1f5f9; }
-        .tag { background: #f1f5f9; color: #334155; font-size: 0.76rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; }
+/* Cards Grid */
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 28px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.2s, box-shadow 0.2s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px -8px rgba(15,23,42,0.1); }
+.pill { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
+.pill-blue { background: #eff6ff; color: #1d4ed8; }
+.pill-green { background: #ecfdf5; color: #047857; }
+.pill-indigo { background: #eef2ff; color: #4338ca; }
+.card h3 { font-size: 1.15rem; font-weight: 700; color: var(--navy); margin-bottom: 10px; line-height: 1.35; }
+.card p { font-size: 0.92rem; color: var(--text-muted); margin-bottom: 20px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 14px; border-top: 1px solid #f1f5f9; }
+.tag { background: #f1f5f9; color: #334155; font-size: 0.76rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; }
 
-        /* Skills */
-        .skill-box { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
-        .skill-box h3 { font-size: 1.02rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
-        .skill-box p { font-size: 0.88rem; color: var(--text-muted); }
+/* Skills */
+.skill-box { background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 22px; }
+.skill-box h3 { font-size: 1.02rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+.skill-box p { font-size: 0.88rem; color: var(--text-muted); }
 
-        /* Experience & Certs Layout */
-        .two-col { display: grid; grid-template-columns: 1.7fr 1fr; gap: 48px; }
-        .timeline { border-left: 2px solid #cbd5e1; padding-left: 24px; margin-left: 8px; display: flex; flex-direction: column; gap: 32px; }
-        .role { position: relative; }
-        .role::before { content: ""; position: absolute; left: -31px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--primary); border: 3px solid var(--bg); }
-        .role-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; }
-        .role h3 { font-size: 1.1rem; font-weight: 700; color: var(--navy); }
-        .date { font-size: 0.78rem; font-weight: 600; color: var(--primary); background: #eff6ff; padding: 3px 10px; border-radius: 6px; }
-        .date-muted { font-size: 0.82rem; color: var(--text-muted); font-weight: 500; }
-        .company { font-size: 0.9rem; font-weight: 600; color: #334155; margin: 4px 0 10px; }
-        .role ul { padding-left: 18px; color: var(--text-muted); font-size: 0.9rem; display: flex; flex-direction: column; gap: 6px; }
-        .role p { color: var(--text-muted); font-size: 0.9rem; }
+/* Experience & Certs Layout */
+.two-col { display: grid; grid-template-columns: 1.65fr 1fr; gap: 48px; }
+.timeline { border-left: 2px solid #cbd5e1; padding-left: 24px; margin-left: 8px; display: flex; flex-direction: column; gap: 32px; }
+.role { position: relative; }
+.role::before { content: ""; position: absolute; left: -31px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--primary); border: 3px solid var(--bg); }
+.role-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; }
+.role h3 { font-size: 1.1rem; font-weight: 700; color: var(--navy); }
+.date { font-size: 0.78rem; font-weight: 600; color: var(--primary); background: #eff6ff; padding: 3px 10px; border-radius: 6px; }
+.date-muted { font-size: 0.82rem; color: var(--text-muted); font-weight: 500; }
+.company { font-size: 0.9rem; font-weight: 600; color: #334155; margin: 4px 0 10px; }
+.role ul { padding-left: 18px; color: var(--text-muted); font-size: 0.9rem; display: flex; flex-direction: column; gap: 6px; }
+.role p { color: var(--text-muted); font-size: 0.9rem; }
 
-        .cert-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 36px; }
-        .cert-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
-        .cert-item strong { display: block; font-size: 0.9rem; color: var(--navy); }
-        .cert-item span { font-size: 0.78rem; color: var(--text-muted); }
+.cert-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 36px; }
+.cert-item { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.cert-item strong { display: block; font-size: 0.9rem; color: var(--navy); }
+.cert-item span { font-size: 0.78rem; color: var(--text-muted); }
 
-        /* Footer */
-        footer { background: var(--navy); color: #cbd5e1; padding: 64px 0 36px; }
-        .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.1); }
-        .footer-top h2 { color: #fff; margin: 0 0 8px; }
-        .footer-top p { color: #94a3b8; max-width: 540px; font-size: 0.95rem; }
-        .footer-btns { display: flex; flex-wrap: wrap; gap: 12px; }
-        .footer-bottom { padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; font-size: 0.82rem; color: #64748b; gap: 12px; }
+/* Footer */
+footer { background: var(--navy); color: #cbd5e1; padding: 64px 0 36px; }
+.footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.footer-top h2 { color: #fff; margin: 0 0 8px; }
+.footer-top p { color: #94a3b8; max-width: 540px; font-size: 0.95rem; }
+.footer-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.footer-bottom { padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; font-size: 0.82rem; color: #64748b; gap: 12px; }
 
-        @media (max-width: 820px) {
-            .two-col { grid-template-columns: 1fr; }
-            .nav-links { display: none; }
-        }
-    </style>
+@media (max-width: 820px) {
+  .two-col { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+}
+</style>
 </head>
 <body>
 
-    <nav>
-        <div class="container nav-inner">
-            <a href="#" class="logo">Svapnil<span>.</span>Vakharia</a>
-            <div class="nav-links">
-                <a href="#impact">Case Studies</a>
-                <a href="#skills">Tech Stack</a>
-                <a href="#experience">Experience</a>
-                <a href="#certifications">Certifications</a>
-            </div>
-            <a href="#contact" class="btn-nav">Get in Touch</a>
-        </div>
-    </nav>
+<nav>
+  <div class="container nav-inner">
+    <a href="#" class="logo">Svapnil<span>.</span>Vakharia</a>
+    <div class="nav-links">
+      <a href="#impact">Case Studies</a>
+      <a href="#skills">Tech Stack</a>
+      <a href="#experience">Experience</a>
+      <a href="#certifications">Certifications</a>
+    </div>
+    <a href="#contact" class="btn-nav">Get in Touch</a>
+  </div>
+</nav>
 
-    <header>
-        <div class="container">
-            <div class="badge"><span class="dot"></span> Open to International Remote &amp; Global Enterprise BI Roles</div>
-            <h1>Senior Power BI Developer &amp; <span>Databricks AI/BI</span> Specialist</h1>
-            <p class="hero-sub">
-                5+ years of hands-on experience architecting sub-second enterprise BI solutions, automated cloud ETL pipelines, and natural-language AI analytics across <strong>Banking, SaaS, and Microfinance</strong> for clients in <strong>Australia, Denmark, and India</strong>.
-            </p>
-            <div class="hero-actions">
-                <a href="#impact" class="btn-primary">Explore Case Studies</a>
-                <a href="Svapnil_Vakharia_CV.pdf" target="_blank" class="btn-secondary">Download CV (PDF)</a>
-                <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn-secondary">LinkedIn Profile</a>
-            </div>
+<header>
+  <div class="container">
+    <div class="badge"><span class="dot"></span> Open to International Remote &amp; Global Enterprise BI Roles</div>
+    <h1>Senior Power BI Developer &amp; <span>Databricks AI/BI</span> Specialist</h1>
+    <p class="hero-sub">
+      5+ years of hands-on experience architecting sub-second enterprise BI solutions, automated cloud ETL pipelines, and natural-language AI analytics across <strong>Banking, SaaS, and Microfinance</strong> for clients in <strong>Australia, Denmark, and India</strong>.
+    </p>
+    <div class="hero-actions">
+      <a href="#impact" class="btn-primary">Explore Case Studies</a>
+      <a href="Svapnil_Vakharia_CV.pdf" target="_blank" class="btn-secondary">Download CV (PDF)</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener" class="btn-secondary">LinkedIn Profile</a>
+    </div>
+    <div class="metrics">
+      <div><div class="metric-val">20–30%</div><div class="metric-lbl">Dashboard Load Time Reduction</div></div>
+      <div><div class="metric-val">3 Countries</div><div class="metric-lbl">Enterprise Delivery (AU, DK, IN)</div></div>
+      <div><div class="metric-val">7+ Certs</div><div class="metric-lbl">Microsoft, Databricks &amp; Tableau</div></div>
+      <div><div class="metric-val">11+ Yrs</div><div class="metric-lbl">Prior Academic &amp; BI Mentoring</div></div>
+    </div>
+  </div>
+</header>
 
-            <div class="metrics">
-                <div>
-                    <div class="metric-val">20–30%</div>
-                    <div class="metric-lbl">Dashboard Load Time Reduction</div>
-                </div>
-                <div>
+<section id="impact">
+  <div class="container">
+    <div class="sec-tag">Proven Business Value</div>
+    <h2>Enterprise Impact &amp; Case Studies</h2>
+    <p class="sec-desc">Key architectural solutions delivered across global banking, SaaS, and financial environments.</p>
+    <div class="grid-3">
+      <div class="card">
+        <div>
+          <span class="pill pill-blue">Banking • Australia</span>
+          <h3>AI-Powered Self-Service Analytics with Databricks Genie</h3>
