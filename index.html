@@ -79,6 +79,18 @@ footer{background:var(--navy);color:#cbd5e1;padding:60px 0 32px}
 .hero-photo-wrap{position:relative;width:230px;height:230px;border-radius:50%;padding:6px;background:linear-gradient(135deg,#3b82f6,#34d399);box-shadow:0 20px 40px -12px rgba(0,0,0,0.45);flex-shrink:0}
 .hero-photo{width:100%;height:100%;object-fit:cover;object-position:center top;border-radius:50%;border:4px solid #0f172a;display:block}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr;text-align:left}.hero-photo-wrap{width:170px;height:170px;margin-bottom:8px;order:-1}}
+.arch-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:32px;margin-top:36px;box-shadow:0 4px 20px -6px rgba(15,23,42,0.06)}
+.arch-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.arch-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:stretch}
+.arch-node{background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:18px;position:relative}
+.arch-node.highlight{background:#eff6ff;border-color:#93c5fd}
+.arch-step{font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:var(--primary);margin-bottom:6px}
+.arch-node h4{font-size:0.98rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+.arch-node p{font-size:0.82rem;color:var(--muted);line-height:1.45}
+.demo-frame{margin-top:24px;border-radius:12px;overflow:hidden;border:1px solid var(--border);background:#f1f5f9}
+.demo-frame iframe{width:100%;height:480px;border:0;display:block}
+@media(max-width:900px){.arch-flow{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -162,6 +174,47 @@ footer{background:var(--navy);color:#cbd5e1;padding:60px 0 32px}
       <div class="ach-box"><strong>End-to-End ETL Automation:</strong> Eliminated manual processing hours weekly by automating BI ETL pipelines via Azure Data Factory and Power Automate.</div>
       <div class="ach-box"><strong>Global Compliance &amp; Governance:</strong> Delivered enterprise BI solutions across India, Australia, and Denmark adhering to strict enterprise security and governance standards.</div>
     </div>
+        <!-- Interactive Architecture Blueprint & Live Demo -->
+    <div class="arch-card">
+      <div class="arch-header">
+        <div>
+          <span class="sec-tag">Reference Architecture</span>
+          <h3 style="font-size:1.3rem;font-weight:800;color:var(--navy);margin-top:2px">Enterprise Databricks AI/BI &amp; Power BI Semantic Architecture</h3>
+        </div>
+        <span class="pill pill-blue" style="margin:0">Sub-Second Query Performance</span>
+      </div>
+
+      <div class="arch-flow">
+        <div class="arch-node">
+          <div class="arch-step">01 • Ingestion &amp; Governance</div>
+          <h4>Azure Data Factory &amp; Unity Catalog</h4>
+          <p>Automated ETL pipelines ingesting multi-source banking &amp; SaaS records into governed Bronze/Silver/Gold Delta tables with lineage and access controls.</p>
+        </div>
+        <div class="arch-node">
+          <div class="arch-step">02 • Query Acceleration</div>
+          <h4>Databricks SQL &amp; Materialized Views</h4>
+          <p>Pre-aggregated Materialized Views and Delta caching cut analytical query latency by 20–30% across high-volume datasets.</p>
+        </div>
+        <div class="arch-node highlight">
+          <div class="arch-step">03 • Conversational AI</div>
+          <h4>Databricks Genie &amp; Agent Mode</h4>
+          <p>Curated knowledge stores with certified SQL, semantic metadata, and benchmarks enabling natural-language root-cause analysis.</p>
+        </div>
+        <div class="arch-node">
+          <div class="arch-step">04 • Enterprise BI Layer</div>
+          <h4>Power BI Composite Models &amp; RLS</h4>
+          <p>Star-schema semantic models with query folding, incremental refresh, DAX optimization, and row-level security for executive reporting.</p>
+        </div>
+      </div>
+
+      <!-- Optional: Replace 'YOUR_POWER_BI_PUBLIC_EMBED_URL' once you publish a sample report using public data -->
+      <!--
+      <div class="demo-frame">
+        <iframe title="Sample Executive Banking & Retail BI Report" src="YOUR_POWER_BI_PUBLIC_EMBED_URL" allowfullscreen="true"></iframe>
+      </div>
+      -->
+    </div>
+
   </div>
 </section>
 
