@@ -94,6 +94,13 @@ footer{background:var(--navy);color:#cbd5e1;padding:60px 0 32px}
 .quote-text{font-size:0.93rem;color:var(--text);font-style:italic;margin-bottom:14px;line-height:1.6}
 .quote-author{font-size:0.82rem;font-weight:700;color:var(--navy)}
 .quote-role{font-size:0.78rem;color:var(--muted)}
+.form-card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:28px;margin-top:32px;box-shadow:0 2px 10px -4px rgba(15,23,42,0.06)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.form-input{width:100%;padding:11px 14px;border:1px solid var(--border);border-radius:8px;font-family:inherit;font-size:0.92rem;color:var(--text);background:var(--bg)}
+.form-input:focus{outline:none;border-color:var(--primary);background:#fff}
+.form-full{grid-column:1 / -1}
+@media(max-width:640px){.form-grid{grid-template-columns:1fr}}
+
 
 </style>
 </head>
@@ -426,7 +433,24 @@ footer{background:var(--navy);color:#cbd5e1;padding:60px 0 32px}
      </div>
   </div>
 </section>
+    <!-- Recruiter Inquiry & Stakeholder Feedback Form -->
+    <div class="form-card">
+      <div class="sec-tag">Direct Message</div>
+      <h3 style="font-size:1.25rem;font-weight:800;color:var(--navy);margin-top:2px">Send an Inquiry or Endorsement</h3>
+      <p style="font-size:0.88rem;color:var(--muted);margin-top:4px">No login required. Messages go directly to my inbox and I typically respond within 24 hours.</p>
 
+      <form action="https://formspree.io/f/xvkryqlo" method="POST" class="form-grid">
+        <input type="text" name="name" placeholder="Your Name" required class="form-input">
+        <input type="email" name="email" placeholder="Work Email" required class="form-input">
+        <input type="text" name="company" placeholder="Company / Role / Location (e.g., Sydney, London, Remote)" class="form-input form-full">
+        <textarea name="message" rows="4" placeholder="Share role details, consulting requirements, or stakeholder feedback..." required class="form-input form-full"></textarea>
+        <!-- Custom email subject line for your inbox -->
+        <input type="hidden" name="_subject" value="New Portfolio Inquiry via svapnil99.github.io">
+        <div class="form-full">
+          <button type="submit" class="btn-primary" style="border:none;cursor:pointer">Send Message</button>
+        </div>
+      </form>
+    </div>
 <footer id="contact">
   <div class="container">
     <div class="footer-top">
